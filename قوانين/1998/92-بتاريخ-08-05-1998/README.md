@@ -1,6 +1,6 @@
-# قانون رقم 92 لسنة 1998 بتاريخ 08-05-1998
+# قانون رقم 92 لسنة 1998 فى شأن زيادة المعاشات المستحقة وفقا لأحكام قانونى الضمان الاجتماعى ونظام التأمين الاجتماعى الشامل
 
-- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/92_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2092%20%D9%84%D8%B3%D9%86%D8%A9%201998%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2008-05-1998.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/92_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2092%20%D9%84%D8%B3%D9%86%D8%A9%201998%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2008-05-1998.txt>
-- Date: 1998-06-07 (Constitution 2014 art. 225 default: publication date 1998-05-08 + 30 days.)
-- Text layer: source-ocr
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=18932&Type=6&NID=19197>
+- Date: 1998-07-01 (Own article: "ويعمل به اعتبارا من اول يوليو 1998" (in force 1 July 1998).)
+- Text layer: html
 - Units: full text (no article headings found)
