@@ -1,6 +1,6 @@
-# قانون رقم 91 لسنة 2000 بتعديل بعض أحكام قانون تنظيم بعض أوضاع وإجراءات التقاضي فى مسائل الأحوال الشخصية الصادر بالقانون رقم 1 لسنة 2000
+# قانون رقم 91 لسنة 2000 بتاريخ 18-05-2000
 
-- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=18863&Type=6&NID=19072>
-- Date: 2000-05-19 (Own article: "ويعمل به اعتبارا من اليوم التالي لتاريخ نشره" (the day after publication on 18 May 2000, gazette header).)
-- Text layer: html
+- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Civil%20and%20political%20rights/pdf_Civil_political/91_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2091%20%D9%84%D8%B3%D9%86%D8%A9%202000%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2018-05-2000.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Civil%20and%20political%20rights/pdf_Civil_political/91_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2091%20%D9%84%D8%B3%D9%86%D8%A9%202000%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2018-05-2000.txt>
+- Date: 2000-06-17 (Constitution 2014 art. 225 default: publication date 2000-05-18 + 30 days.)
+- Text layer: source-ocr
 - Units: full text (no article headings found)
