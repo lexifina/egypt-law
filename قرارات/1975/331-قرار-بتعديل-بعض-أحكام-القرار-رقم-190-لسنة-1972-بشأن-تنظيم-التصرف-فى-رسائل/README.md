@@ -1,0 +1,6 @@
+# قرار رقم 331 لسنة 1975 بتعديل بعض أحكام القرار رقم 190 لسنة 1972 بشأن تنظيم التصرف فى رسائل الزيتون الأسود المستورد من اليونان
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=50206&Type=6&NID=64095>
+- Date: 1975-11-19 (No entry-into-force article; published 18 October 1975 (gazette header); Constitution 1971 art. 188: in force one month after the day following publication.)
+- Text layer: html
+- Units: 2
