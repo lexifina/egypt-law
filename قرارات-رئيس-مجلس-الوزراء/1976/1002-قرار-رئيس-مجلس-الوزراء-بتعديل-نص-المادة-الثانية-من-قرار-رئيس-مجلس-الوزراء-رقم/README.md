@@ -1,0 +1,6 @@
+# قرار رئيس مجلس الوزراء رقم 1002 لسنة 1976 بتعديل نص المادة الثانية من قرار رئيس مجلس الوزراء رقم 704 لسنة 1976
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=34955&Type=6&NID=43538>
+- Date: 1976-11-29 (No entry-into-force article; published 28 October 1976 (gazette header); Constitution 1971 art. 188: in force one month after the day following publication.)
+- Text layer: html
+- Units: full text (no article headings found)
