@@ -1,0 +1,6 @@
+# قرار رئيس مجلس الوزراء رقم 421 لسنة 1976 بإضافة المؤسسة العامة الاقتصادية للقوات المسلحة إلى الجدول المرافق لقرار رئيس مجلس الوزراء رقم 909 لسنة 1975
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=34776&Type=6&NID=43189>
+- Date: 1976-06-21 (No entry-into-force article; published 20 May 1976 (gazette header); Constitution 1971 art. 188: in force one month after the day following publication.)
+- Text layer: html
+- Units: full text (no article headings found)
