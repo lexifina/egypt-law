@@ -1,6 +1,6 @@
-# قانون رقم 1 لسنة 1996 فى شأن الموانى التخصصية
+# قانون رقم 1 لسنة 1996 بتاريخ 01-02-1996
 
-- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=19053&Type=6&NID=19422>
-- Date: 1996-02-02 (Own article: "ويعمل به من اليوم التالي لتاريخ نشره" (the day after publication on 1 February 1996, gazette header).)
-- Text layer: html
+- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/1_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%201%20%D9%84%D8%B3%D9%86%D8%A9%201996%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2001-02-1996.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/1_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%201%20%D9%84%D8%B3%D9%86%D8%A9%201996%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2001-02-1996.txt>
+- Date: 1996-02-23 (Constitution 2014 art. 225 default: publication date 1996-01-24 + 30 days.)
+- Text layer: source-ocr
 - Units: full text (no article headings found)
