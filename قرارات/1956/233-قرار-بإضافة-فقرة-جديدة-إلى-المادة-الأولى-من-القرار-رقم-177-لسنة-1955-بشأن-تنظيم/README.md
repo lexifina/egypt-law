@@ -1,0 +1,6 @@
+# قرار رقم 233 لسنة 1956 بإضافة فقرة جديدة إلى المادة الأولى من القرار رقم 177 لسنة 1955 بشأن تنظيم الصعود على البواخر فى الموانى المصرية
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=23806&Type=6&NID=26756>
+- Date: 1956-11-01 (Own article: "ويعمل به من تاريخ نشره في الجريدة الرسمية،" (publication on 1 November 1956, gazette header).)
+- Text layer: html
+- Units: 2
