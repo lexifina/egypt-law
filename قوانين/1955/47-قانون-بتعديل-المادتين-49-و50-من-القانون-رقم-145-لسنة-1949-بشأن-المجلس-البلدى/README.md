@@ -1,0 +1,6 @@
+# قانون رقم 47 لسنة 1955 بتعديل المادتين 49 و50 من القانون رقم 145 لسنة 1949 بشأن المجلس البلدى لمدينة القاهرة
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=21910&Type=6&NID=23557>
+- Date: 1955-01-27 (Own article: "ويعمل به من تاريخ نشره في الجريدة الرسمية،" (publication on 27 January 1955, gazette header).)
+- Text layer: html
+- Units: 2
