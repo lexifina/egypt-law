@@ -1,6 +1,6 @@
-# قانون رقم 81 لسنة 1997 بتعديل بعض أحكام القانون رقم 127 لسنة 1955 فى شأن مزاولة مهنة الصيدلة
+# قانون رقم 81 لسنة 1997 بتاريخ 25-05-1997
 
-- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=19029&Type=6&NID=19362>
-- Date: 1997-05-26 (Own article: "ويعمل به من اليوم التالي لتاريخ نشره" (the day after publication on 25 May 1997, gazette header).)
-- Text layer: html
+- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Social%20and%20cultural%20rights/pdf_Social/81_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2081%20%D9%84%D8%B3%D9%86%D8%A9%201997%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2025-05-1997.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Social%20and%20cultural%20rights/pdf_Social/81_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2081%20%D9%84%D8%B3%D9%86%D8%A9%201997%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2025-05-1997.txt>
+- Date: 1997-06-23 (Constitution 2014 art. 225 default: publication date 1997-05-24 + 30 days.)
+- Text layer: source-ocr
 - Units: full text (no article headings found)
