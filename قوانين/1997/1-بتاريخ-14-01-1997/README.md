@@ -1,6 +1,6 @@
-# قانون رقم 1 لسنة 1997 بتنظيم الطعن فى الأحكام النهائية الصادرة من المحكمة العليا للقيم فى المنازعات المنصوص عليها فى المادة (6) من قرار رئيس الجمهورية بالقانون رقم 141 لسنة 1981 بتصفية الأوضاع الناشئة عن فرض الحراسة
+# قانون رقم 1 لسنة 1997 بتاريخ 14-01-1997
 
-- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=18993&Type=6&NID=19279>
-- Date: 1997-01-15 (Own article: "ويعمل به من اليوم التالي لتاريخ نشره" (the day after publication on 14 January 1997, gazette header).)
-- Text layer: html
+- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/State%20and%20System%20of%20Government/pdf_State/1_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%201%20%D9%84%D8%B3%D9%86%D8%A9%201997%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2014-01-1997.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/State%20and%20System%20of%20Government/pdf_State/1_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%201%20%D9%84%D8%B3%D9%86%D8%A9%201997%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2014-01-1997.txt>
+- Date: 1997-02-12 (Constitution 2014 art. 225 default: publication date 1997-01-13 + 30 days.)
+- Text layer: source-ocr
 - Units: full text (no article headings found)
