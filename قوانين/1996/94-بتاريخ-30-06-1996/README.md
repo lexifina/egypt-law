@@ -1,6 +1,6 @@
-# قانون رقم 94 لسنة 1996 بإعفاء سفن أعالى البحار من الضريبة الجمركية وضريبة المبيعات
+# قانون رقم 94 لسنة 1996 بتاريخ 30-06-1996
 
-- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=19104&Type=6&NID=19521>
-- Date: 1996-07-01 (Own article: "ويعمل به من اليوم التالي لتاريخ نشره" (the day after publication on 30 June 1996, gazette header).)
-- Text layer: html
+- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/94_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2094%20%D9%84%D8%B3%D9%86%D8%A9%201996%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2030-06-1996.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/94_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2094%20%D9%84%D8%B3%D9%86%D8%A9%201996%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2030-06-1996.txt>
+- Date: 1996-07-30 (Constitution 2014 art. 225 default: publication date 1996-06-30 + 30 days.)
+- Text layer: source-ocr
 - Units: full text (no article headings found)
