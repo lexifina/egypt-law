@@ -1,6 +1,6 @@
-# قانون رقم 22 لسنة 1998 بتاريخ 25-04-1998
+# قانون رقم 22 لسنة 1998 بإضافة مادة جديدة إلى القانون رقم 1 لسنة 1996 فى شأن الموانى التخصصية
 
-- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/22_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2022%20%D9%84%D8%B3%D9%86%D8%A9%201998%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2025-04-1998.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/22_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2022%20%D9%84%D8%B3%D9%86%D8%A9%201998%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2025-04-1998.txt>
-- Date: 1998-05-25 (Constitution 2014 art. 225 default: publication date 1998-04-25 + 30 days.)
-- Text layer: source-ocr
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=18902&Type=6&NID=19151>
+- Date: 1998-05-26 (No entry-into-force article; published 25 April 1998 (gazette header); Constitution 1971 art. 188: in force one month after the day following publication.)
+- Text layer: html
 - Units: full text (no article headings found)
