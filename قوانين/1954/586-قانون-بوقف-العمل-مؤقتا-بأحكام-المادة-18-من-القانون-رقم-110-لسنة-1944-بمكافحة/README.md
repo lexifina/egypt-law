@@ -1,0 +1,6 @@
+# قانون رقم 586 لسنة 1954 بوقف العمل مؤقتا بأحكام المادة 18 من القانون رقم 110 لسنة 1944 بمكافحة الأمية ونشر الثقافة الشعبية
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=20950&Type=6&NID=22437>
+- Date: 1954-11-11 (Own article: "ويعمل به من تاريخ نشره في الجريدة الرسمية،" (publication on 11 November 1954, gazette header).)
+- Text layer: html
+- Units: 2
