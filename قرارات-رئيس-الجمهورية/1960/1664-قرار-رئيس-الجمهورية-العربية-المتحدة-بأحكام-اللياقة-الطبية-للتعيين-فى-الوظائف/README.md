@@ -1,0 +1,6 @@
+# قرار رئيس الجمهورية العربية المتحدة رقم 1664 لسنة 1960 بأحكام اللياقة الطبية للتعيين فى الوظائف العامة
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=26636&Type=6&NID=30891>
+- Date: 1960-11-29 (Own article: "ويعمل به في اقليم مصر بعد ثلاثين يوما من تاريخ نشره،" (publication 30 October 1960, gazette header).)
+- Text layer: html
+- Units: 21
