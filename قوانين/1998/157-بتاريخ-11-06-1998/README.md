@@ -1,6 +1,6 @@
-# قانون رقم 157 لسنة 1998 بشأن بعض أحكام قانون الجهاز المركزى للمحاسبات الصادر بالقانون رقم 144 لسنة 1988
+# قانون رقم 157 لسنة 1998 بتاريخ 11-06-1998
 
-- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=18948&Type=6&NID=19219>
-- Date: 1998-06-12 (Own article: "ويعمل به من اليوم التالي لتاريخ نشره" (the day after publication on 11 June 1998, gazette header).)
-- Text layer: html
+- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/State%20and%20System%20of%20Government/pdf_State/157_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%20157%20%D9%84%D8%B3%D9%86%D8%A9%201998%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2011-06-1998.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/State%20and%20System%20of%20Government/pdf_State/157_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%20157%20%D9%84%D8%B3%D9%86%D8%A9%201998%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2011-06-1998.txt>
+- Date: 1998-07-11 (Constitution 2014 art. 225 default: publication date 1998-06-11 + 30 days.)
+- Text layer: source-ocr
 - Units: 5
