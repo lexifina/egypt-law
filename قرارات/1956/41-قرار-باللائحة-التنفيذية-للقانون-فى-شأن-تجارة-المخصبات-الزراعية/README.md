@@ -1,0 +1,6 @@
+# قرار باللائحة التنفيذية للقانون رقم 41 لسنة 1956 فى شأن تجارة المخصبات الزراعية
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=23451&Type=6&NID=26011>
+- Date: 1956-03-22 (Own article: "يعمل بهذا القرار من تاريخ نشره في الجريدة الرسمية،" (publication on 22 March 1956, gazette header).)
+- Text layer: html
+- Units: 19
