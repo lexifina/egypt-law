@@ -1,6 +1,6 @@
-# قانون رقم 20 لسنة 1989 بتاريخ 01-03-1990
+# قانون رقم 20 لسنة 1989 بالترخيص لوزير البترول والثروة المعدنية فى التعاقد مع الهيئة المصرية العامة للبترول وفيليبس بتروليم انترناشيونال كوربوريشن ايجبت وربسول اكسبلوريشن اس. ايه. وكونوكو جنوب أم بركة ليمتد لتعديل الاتفاقية الموقعة بموجب القانون رقم 97 لسنة 1987 فى شأن البحث عن البترول واستغلاله فى م
 
-- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/20_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2020%20%D9%84%D8%B3%D9%86%D8%A9%201989%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2001-03-1990.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/20_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2020%20%D9%84%D8%B3%D9%86%D8%A9%201989%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2001-03-1990.txt>
-- Date: 1989-06-09 (Constitution 2014 art. 225 default: publication date 1989-05-10 + 30 days.)
-- Text layer: source-ocr
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=27639&Type=6&NID=32280>
+- Date: 1990-03-02 (Own article: "ويعمل به من اليوم التالي لتاريخ نشره" (the day after publication on 1 March 1990, gazette header).)
+- Text layer: html
 - Units: full text (no article headings found)
