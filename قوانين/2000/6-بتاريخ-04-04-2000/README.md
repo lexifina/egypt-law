@@ -1,6 +1,6 @@
-# قانون رقم 6 لسنة 2000 باستمرار العمل بالقانون رقم 29 لسنة 1972 بتفويض رئيس الجمهورية فى إصدار قرارات لها قوة القانون
+# قانون رقم 6 لسنة 2000 بتاريخ 04-04-2000
 
-- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=18806&Type=6&NID=18991>
-- Date: 2000-04-05 (Own article: "ويعمل به اعتبارا من اليوم التالي لتاريخ نشره" (the day after publication on 4 April 2000, gazette header).)
-- Text layer: html
+- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/State%20and%20System%20of%20Government/pdf_State/6_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%206%20%D9%84%D8%B3%D9%86%D8%A9%202000%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2004-04-2000.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/State%20and%20System%20of%20Government/pdf_State/6_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%206%20%D9%84%D8%B3%D9%86%D8%A9%202000%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2004-04-2000.txt>
+- Date: 2000-05-04 (Constitution 2014 art. 225 default: publication date 2000-04-04 + 30 days.)
+- Text layer: source-ocr
 - Units: full text (no article headings found)
