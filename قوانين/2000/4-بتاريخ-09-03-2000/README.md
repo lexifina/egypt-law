@@ -1,6 +1,6 @@
-# قانون رقم 4 لسنة 2000 بالتجاوز عن استرداد ما صرف بغير وجه حق من مرتبات أو أجور أو بدلات أو رواتب إضافية أو علاوات خاصة
+# قانون رقم 4 لسنة 2000 بتاريخ 09-03-2000
 
-- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=18773&Type=6&NID=18939>
-- Date: 2000-03-10 (Own article: "ويعمل به من اليوم التالي لتاريخ نشره" (the day after publication on 9 March 2000, gazette header).)
-- Text layer: html
+- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/4_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%204%20%D9%84%D8%B3%D9%86%D8%A9%202000%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2009-03-2000.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/4_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%204%20%D9%84%D8%B3%D9%86%D8%A9%202000%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2009-03-2000.txt>
+- Date: 2000-04-07 (Constitution 2014 art. 225 default: publication date 2000-03-08 + 30 days.)
+- Text layer: source-ocr
 - Units: full text (no article headings found)
