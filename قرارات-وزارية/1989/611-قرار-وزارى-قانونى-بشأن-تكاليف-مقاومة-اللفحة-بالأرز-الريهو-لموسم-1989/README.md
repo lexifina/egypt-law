@@ -1,0 +1,6 @@
+# قرار وزارى رقم 611 لسنة 1989 (قانونى) بشأن تكاليف مقاومة اللفحة بالأرز الريهو لموسم 1989
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=43141&Type=6&NID=55550>
+- Date: 1989-09-02 (No entry-into-force article; published 1 August 1989 (gazette header); Constitution 1971 art. 188: in force one month after the day following publication.)
+- Text layer: html
+- Units: 2
