@@ -1,6 +1,6 @@
-# قانون رقم 172 لسنة 1998 بإضافة فقرة جديدة إلى المادة (12) مكرراً من قانون التقاعد والتأمين والمعاشات للقوات المسلحة الصادر بالقانون رقم 90 لسنة 1975
+# قانون رقم 172 لسنة 1998 بتاريخ 24-11-1998
 
-- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=18987&Type=6&NID=19269>
-- Date: 1998-11-25 (Own article: "ويعمل به من اليوم التالي لتاريخ نشره" (the day after publication on 24 November 1998, gazette header).)
-- Text layer: html
+- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Social%20and%20cultural%20rights/pdf_Social/172_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%20172%20%D9%84%D8%B3%D9%86%D8%A9%201998%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2024-11-1998.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Social%20and%20cultural%20rights/pdf_Social/172_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%20172%20%D9%84%D8%B3%D9%86%D8%A9%201998%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2024-11-1998.txt>
+- Date: 1998-12-24 (Constitution 2014 art. 225 default: publication date 1998-11-24 + 30 days.)
+- Text layer: source-ocr
 - Units: full text (no article headings found)
