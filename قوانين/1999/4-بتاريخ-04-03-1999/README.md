@@ -1,6 +1,6 @@
-# قانون رقم 4 لسنة 1999 بتعديل بعض أحكام القانون رقم 26 لسنة 1983 بنظام العاملين بالمجارى والصرف الصحى
+# قانون رقم 4 لسنة 1999 بتاريخ 04-03-1999
 
-- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=18845&Type=6&NID=19052>
-- Date: 1999-03-05 (Own article: "ويعمل به اعتبارا من اليوم التالي لتاريخ نشره" (the day after publication on 4 March 1999, gazette header).)
-- Text layer: html
+- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Social%20and%20cultural%20rights/pdf_Social/4_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%204%20%D9%84%D8%B3%D9%86%D8%A9%201999%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2004-03-1999.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Social%20and%20cultural%20rights/pdf_Social/4_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%204%20%D9%84%D8%B3%D9%86%D8%A9%201999%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2004-03-1999.txt>
+- Date: 1999-04-03 (Constitution 2014 art. 225 default: publication date 1999-03-04 + 30 days.)
+- Text layer: source-ocr
 - Units: full text (no article headings found)
