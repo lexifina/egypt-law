@@ -1,6 +1,6 @@
-# قانون رقم 83 لسنة 2000 بتاريخ 18-05-2000
+# قانون رقم 83 لسنة 2000 بزيادة المعاشات العسكرية وتعديل بعض أحكام قانون التقاعد والتأمين والمعاشات للقوات المسلحة
 
-- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/83_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2083%20%D9%84%D8%B3%D9%86%D8%A9%202000%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2018-05-2000.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/83_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2083%20%D9%84%D8%B3%D9%86%D8%A9%202000%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2018-05-2000.txt>
-- Date: 2000-06-16 (Constitution 2014 art. 225 default: publication date 2000-05-17 + 30 days.)
-- Text layer: source-ocr
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=18848&Type=6&NID=19056>
+- Date: 2000-06-30 (Own article: "يعمل به اعتبارا من 30/ 6/ 2000" (in force 30 June 2000).)
+- Text layer: html
 - Units: 2
