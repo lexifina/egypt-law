@@ -1,0 +1,6 @@
+# قانون رقم 148 لسنة 1953 باستمرار العمل بأحكام القانون رقم 67 لسنة 1951
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=19678&Type=6&NID=20371>
+- Date: 1953-04-02 (Own article: "ويعمل به من تاريخ نشره في الجريدة الرسمية،" (publication on 2 April 1953, gazette header).)
+- Text layer: html
+- Units: 2
