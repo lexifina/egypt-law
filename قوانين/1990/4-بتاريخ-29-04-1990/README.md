@@ -1,6 +1,6 @@
-# قانون رقم 4 لسنة 1990 فى شأن بعض الأحكام الخاصة بمترو الأنفاق
+# قانون رقم 4 لسنة 1990 بتاريخ 29-04-1990
 
-- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=23123&Type=6&NID=25504>
-- Date: 1990-04-30 (Own article: "ويعمل به من اليوم التالي لتاريخ نشره" (the day after publication on 29 April 1990, gazette header).)
-- Text layer: html
+- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/4_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%204%20%D9%84%D8%B3%D9%86%D8%A9%201990%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2029-04-1990.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/4_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%204%20%D9%84%D8%B3%D9%86%D8%A9%201990%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2029-04-1990.txt>
+- Date: 1990-05-14 (Constitution 2014 art. 225 default: publication date 1990-04-14 + 30 days.)
+- Text layer: source-ocr
 - Units: full text (no article headings found)
