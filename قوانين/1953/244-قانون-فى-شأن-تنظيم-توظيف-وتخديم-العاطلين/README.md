@@ -1,0 +1,6 @@
+# قانون رقم 244 لسنة 1953 فى شأن تنظيم توظيف وتخديم العاطلين
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=19805&Type=6&NID=20565>
+- Date: 1953-05-21 (Own article: "ويعمل به من تاريخ نشره في الجريدة الرسمية،" (publication on 21 May 1953, gazette header).)
+- Text layer: html
+- Units: 13
