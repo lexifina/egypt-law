@@ -1,0 +1,6 @@
+# قرار رئيس جمهورية مصر العربية رقم 103 لسنة 1978 بتعديل قرار رئيس الجمهورية رقم 2281 لسنة 1971
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=67843&Type=6&NID=84845>
+- Date: 1978-04-17 (No entry-into-force article; published 16 March 1978 (gazette header); Constitution 1971 art. 188: in force one month after the day following publication.)
+- Text layer: html
+- Units: 3
