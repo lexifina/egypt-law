@@ -1,0 +1,6 @@
+# قرار رقم 47 لسنة 1991 بإلغاء القرار رقم 116 لسنة 1966 بحظر نقل القمح خارج محافظة المنيا
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=42492&Type=6&NID=54778>
+- Date: 1991-02-02 (Own article: "ويعمل به من تاريخ نشره،" (publication on 2 February 1991, gazette header).)
+- Text layer: html
+- Units: 2
