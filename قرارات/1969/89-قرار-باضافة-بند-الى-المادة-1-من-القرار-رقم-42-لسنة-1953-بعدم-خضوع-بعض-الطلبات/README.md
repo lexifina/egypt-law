@@ -1,0 +1,6 @@
+# قرار رقم 89 لسنة 1969 باضافة بند الى المادة 1 من القرار رقم 42 لسنة 1953 بعدم خضوع بعض الطلبات والعرائض لرسم الدمغة على اتساع الورق
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=57243&Type=6&NID=72401>
+- Date: 1969-08-13 (Own article: "ويعمل به من تاريخ نشره،" (publication on 13 August 1969, gazette header).)
+- Text layer: html
+- Units: 2
