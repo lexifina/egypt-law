@@ -1,6 +1,6 @@
-# قانون رقم 209 لسنة 1989 بتاريخ 16-08-1990
+# قانون رقم 209 لسنة 1989 بالترخيص لوزير البترول والثروة المعدنية فى التعاقد مع الهيئة المصرية العامة للبترول وشركة أركووست دلتا انك وشركة فيليبس بتروليم أنترناشونال كوربوريشن دلتا النيل وشركة هوم أويل ايجيبت ليمتد فى شأن البحث عن البترول واستغلاله فى منطقة غرب دلتا النيل
 
-- Source: HazemShoaib (Hugging Face) (copy) (copy: Hugging Face dataset HazemShoaib/Egypt_Laws (copy of https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/209_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%20209%20%D9%84%D8%B3%D9%86%D8%A9%201989%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2016-08-1990.txt)), <https://huggingface.co/datasets/HazemShoaib/Egypt_Laws/resolve/main/Economic%20rights/pdf_Economic%20rights/209_%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%20209%20%D9%84%D8%B3%D9%86%D8%A9%201989%20%D8%A8%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%2016-08-1990.txt>
-- Date: 1989-07-29 (Constitution 2014 art. 225 default: publication date 1989-06-29 + 30 days.)
-- Text layer: source-ocr
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=27667&Type=6&NID=32329>
+- Date: 1990-08-17 (Own article: "ويعمل به من اليوم التالي لتاريخ نشره" (the day after publication on 16 August 1990, gazette header).)
+- Text layer: html
 - Units: full text (no article headings found)
