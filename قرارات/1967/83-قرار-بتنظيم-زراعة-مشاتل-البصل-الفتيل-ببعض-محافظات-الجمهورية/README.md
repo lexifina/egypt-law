@@ -1,0 +1,6 @@
+# قرار رقم 83 لسنة 1967 بتنظيم زراعة مشاتل البصل الفتيل ببعض محافظات الجمهورية
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=59577&Type=6&NID=75159>
+- Date: 1967-08-13 (Own article: "ويعمل به من تاريخ نشره،" (publication on 13 August 1967, gazette header).)
+- Text layer: html
+- Units: 5
