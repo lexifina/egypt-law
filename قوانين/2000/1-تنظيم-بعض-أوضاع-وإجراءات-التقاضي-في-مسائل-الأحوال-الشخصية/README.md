@@ -1,6 +1,6 @@
-# قانون رقم 1 لسنة 2000 بإصدار قانون تنظيم بعض أوضاع وإجراءات التقاضى فى مسائل الأحوال الشخصية
+# قانون رقم 1 لسنة 2000 بإصدار قانون تنظيم بعض أوضاع وإجراءات التقاضي في مسائل الأحوال الشخصية
 
-- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=34731&Type=6&NID=43122>
-- Date: 2000-02-29 (Own article: "ويعمل به بعد شهر من اليوم التالي لتاريخ نشره" (publication 29 January 2000, gazette header).)
+- Source: ويكي مصدر (ar.wikisource.org) (copy) (copy: Arabic Wikisource), <https://ar.wikisource.org/wiki/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D8%B1%D9%82%D9%85_1_%D9%84%D8%B3%D9%86%D8%A9_2000_-_%D9%85%D8%B5%D8%B1>
+- Date: 2000-03-01 (نشر في الجريدة الرسمية في 29 يناير 2000، ويعمل به بعد شهر من تاريخ نشره (المادة التاسعة من مواد الإصدار).)
 - Text layer: html
 - Units: 79
