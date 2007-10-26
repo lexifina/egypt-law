@@ -1,0 +1,6 @@
+# قرار رقم 446 لسنة 2007 بتشكيل مجلس إدارة صندوق إعانة الجمعيات والمؤسسات الأهلية
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=16742&Type=6&NID=16436>
+- Date: 2007-10-26 (No entry-into-force article; published 25 September 2007 (gazette header); Constitution 1971 art. 188: in force one month after the day following publication.)
+- Text layer: html
+- Units: full text (no article headings found)
