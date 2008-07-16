@@ -1,0 +1,6 @@
+# قرار قيد رقم 911 لسنة 2008 لمعية تحفيظ القرآن الكريم بأرمنا - نصر النوبة بجهة نصر النوبة - محافظة أسوان
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=11898&Type=6&NID=11169>
+- Date: 2008-07-16 (No entry-into-force article; published 15 June 2008 (gazette header); Constitution 1971 art. 188: in force one month after the day following publication.)
+- Text layer: html
+- Units: 3
