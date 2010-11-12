@@ -1,0 +1,6 @@
+# قرار رقم 78 لسنة 2010 باستبدال نص الفقرة الأولى من المادة الرابعة من النظام الأساسى بنص آخر
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=52763&Type=6&NID=67167>
+- Date: 2010-11-12 (No entry-into-force article; published 11 October 2010 (gazette header); Constitution 1971 art. 188: in force one month after the day following publication.)
+- Text layer: html
+- Units: 2
