@@ -1,0 +1,6 @@
+# قرار رقم 5240 لسنة 2010 بحل الجمعية الخيرية المشهرة برقم (2011) لسنة 2004
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=55335&Type=6&NID=70230>
+- Date: 2010-12-15 (No entry-into-force article; published 14 November 2010 (gazette header); Constitution 1971 art. 188: in force one month after the day following publication.)
+- Text layer: html
+- Units: 3
