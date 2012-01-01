@@ -1,0 +1,6 @@
+# قرار رقم 951 لسنة 2012 بتشكيل لجنة إدارة اتحاد مصدرى الأقطان
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=81481&Type=6&NID=100075>
+- Date: 2012-01-01 (Own article: "ويعمل به اعتبارا من 1/ 1/ 2012" (in force 1 January 2012).)
+- Text layer: html
+- Units: full text (no article headings found)
