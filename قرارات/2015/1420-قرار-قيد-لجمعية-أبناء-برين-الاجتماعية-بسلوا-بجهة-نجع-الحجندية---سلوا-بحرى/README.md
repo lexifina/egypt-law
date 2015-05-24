@@ -1,0 +1,6 @@
+# قرار قيد رقم 1420 لسنة 2015 لجمعية أبناء برين الاجتماعية بسلوا بجهة نجع الحجندية - سلوا بحرى - محافظة أسوان
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=95467&Type=6&NID=116052>
+- Date: 2015-05-24 (No entry-into-force article; published 23 April 2015 (gazette header); Constitution 2014 art. 225: in force thirty days after the day following publication.)
+- Text layer: html
+- Units: 3
