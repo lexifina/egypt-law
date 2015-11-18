@@ -1,0 +1,6 @@
+# قرار وزارى رقم 324 لسنة 2015 بحل الجمعية التعاونية للبناء والإسكان لرجال القضاء والنيابة العامة بمحافظتى السويس وجنوب سيناء
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=99061&Type=6&NID=122194>
+- Date: 2015-11-18 (Own article: "ويعمل به من تاريخ نشره، علي الجهات المعنية تنفيذه كل فيما يخصه" (publication on 18 November 2015, gazette header).)
+- Text layer: html
+- Units: full text (no article headings found)
