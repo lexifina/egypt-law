@@ -1,0 +1,6 @@
+# قرار رقم 4936 لسنة 2017 بتعديل قرار المحافظة رقم 11277 لسنة 2012
+
+- Source: laweg.net (copy) (copy: laweg.net (copy of al-Jarida al-Rasmiya)), <https://www.laweg.net/framePlain.aspx?action=ViewActivePages&ItemID=109715&Type=6&NID=135992>
+- Date: 2017-10-06 (No entry-into-force article; published 5 September 2017 (gazette header); Constitution 2014 art. 225: in force thirty days after the day following publication.)
+- Text layer: html
+- Units: 4
