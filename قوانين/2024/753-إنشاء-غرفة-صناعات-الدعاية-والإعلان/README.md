@@ -1,0 +1,6 @@
+# إنشاء غرفة صناعات الدعاية والإعلان
+
+- Source: mksegypt.org (copie) (copy: mksegypt.org), <https://mksegypt.org/ar/decisions/3076>
+- Date: 2024-03-11 (Date 2024-03-11 found in text)
+- Text layer: html
+- Units: full text (no article headings found)
