@@ -1,0 +1,17 @@
+{
+ "corpus": "eg/national/acts",
+ "path": "egypt/national/acts",
+ "acts": 2,
+ "future_branch": "future",
+ "publisher": "State Information Service (Egypt)",
+ "name": "Egypt",
+ "code": "EG",
+ "language": "ar",
+ "coverage": "2 acts, 2 dated versions from 2019-04-23 to 2019-04-23; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2019-04-23",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: State Information Service (Egypt).",
+ "in_force_trailer": "In-force"
+}
